@@ -1,0 +1,13 @@
+openai
+tiktoken
+pdfplumber
+python-docx
+reportlab
+pdf2image
+tqdm
+python-dotenv
+tenacity
+charset-normalizer
+colorama
+pypdf2
+pillow
